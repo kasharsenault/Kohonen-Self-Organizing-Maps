@@ -1,5 +1,0 @@
-# Versions used for the included synthetic experiments (Python 3.12.14).
-# Install with: python -m pip install -r requirements-reproduce.txt -e .
-numpy==2.3.5
-matplotlib==3.11.2
-pytest==9.2.0
