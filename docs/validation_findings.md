@@ -1,9 +1,12 @@
-# T11 - Initial findings from the included runs
+# T11 - Reference validation results
 
-These findings refer to the saved `output/validation/runs.csv`, `stability.csv`,
-and `report.md`: four fixed datasets, 600 observations each, an 8 x 8 map, 40
-epochs, and model/training seeds 7, 42, and 6767. They are descriptive in-sample
-results. The data generator seed is fixed at 6767 across model runs.
+These findings describe a reference run with four fixed datasets, 600 observations
+each, an 8 x 8 map, 40 epochs, and model/training seeds 7, 42, and 6767. They are
+descriptive in-sample results. The data generator seed is fixed at 6767.
+
+Run `python -m ksom.validation` to regenerate the CSV files, map arrays, figures,
+and report under `output/validation/`. Use the versions in
+`requirements-reproduce.txt` with Python 3.12.14 for the reference environment.
 
 ## Observed behaviour
 
@@ -36,7 +39,7 @@ are therefore not automatically a bug: a connected grid can span gaps in the
 input distribution. The learned grid and error histories should be inspected
 together rather than treating occupied node counts as cluster counts.
 
-The included demo's QE initially rises during broad-neighbourhood organization
+The reference demo's QE initially rises during broad-neighbourhood organization
 and then falls to 0.01810. Training is not monotone in QE, and the fixed 40-epoch
 budget is not proof of convergence.
 
