@@ -5,6 +5,11 @@ and `report.md`: four fixed datasets, 600 observations each, an 8 x 8 map, 40
 epochs, and model/training seeds 7, 42, and 6767. They are descriptive in-sample
 results. The data generator seed is fixed at 6767 across model runs.
 
+To reproduce this baseline, run `python -m ksom.validation` from the repository
+root in the installed project environment. The [validation results guide](../output/validation/README.md)
+lists the saved files and the [development guide](developer-guide.md) defines
+the command's reproducibility settings.
+
 ## Observed behaviour
 
 Every one of the 12 runs finishes with lower quantization error (QE) than its
