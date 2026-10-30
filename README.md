@@ -110,6 +110,10 @@ The [project plan](docs/project-plan.md) tracks **T01–T14 and S01–S03**, inc
 owners, implementation locations, status, and remaining deliverables.
 Tasks without an assigned owner are marked **Unassigned**.
 
+Each project folder also has a README explaining its tasks and current contents.
+For the learning steps, see the [package task map](src/ksom/README.md); for
+theory and experiment write-ups, see the [documentation index](docs/README.md).
+
 The baseline learning components T01–T07 and demo T10 are implemented. T11 has a
 four-dataset validation baseline. T08 and T09 have supporting work, with dedicated
 map visualizations and broader tests still to complete. T12, T14, and the optional

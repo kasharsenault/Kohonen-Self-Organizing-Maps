@@ -1,7 +1,11 @@
-# Saved results
+# T10 and T11 - Saved demo and validation results
 
 Start with the figures and reports. The CSV and NPZ files let you inspect or
 reproduce the numerical results; you do not need to open every file.
+
+The [demo directory](demo/README.md) belongs to T10. The
+[validation directory](validation/README.md) belongs to T11. Their READMEs explain
+the settings and files saved by each command.
 
 ## Demo
 
