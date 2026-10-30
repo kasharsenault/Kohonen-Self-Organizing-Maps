@@ -23,8 +23,10 @@ dist/
 /archives/
 /data/raw/*
 !/data/raw/.gitkeep
+!/data/raw/README.md
 /data/processed/*
 !/data/processed/.gitkeep
+!/data/processed/README.md
 
 # Optional frontend dependencies and local OS files
 node_modules/
