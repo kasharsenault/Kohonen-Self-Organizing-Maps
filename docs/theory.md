@@ -4,6 +4,11 @@ These notes describe the conventional online SOM implemented here. KSOM means
 **Kohonen** SOM, not kernel SOM. A Kohonen SOM is the conventional
 SOM itself; it does not extend a separate traditional SOM.
 
+For the implementation, see [som.py](../src/ksom/som.py): section 3 explains
+T04 (distance and BMU), section 4 explains T06 (weight updates), and section 5
+explains T07 (training). The Gaussian neighbourhood used by those steps is T05
+in [neighbourhood.py](../src/ksom/neighbourhood.py).
+
 ## 1. Learning problem and representation
 
 Unsupervised learning looks for structure without target labels. Clustering groups
