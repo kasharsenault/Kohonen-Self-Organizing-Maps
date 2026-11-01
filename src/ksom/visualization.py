@@ -19,7 +19,7 @@ def hit_map(model, data):
 
 
 def component_planes(model, feature_names):
-    """Return {feature name: (rows, cols) plane}; same orientation as the grid."""
+    """Return {feature name: (rows, cols) plane}, in the same orientation as the grid."""
     names = list(feature_names)
     if len(names) != model.input_dim:
         raise ValueError(f"need {model.input_dim} feature names, got {len(names)}")
@@ -43,9 +43,9 @@ def _safe_name(name):
 def _save_grid(grid, title, subtitle, colorbar_label, path):
     fig = Figure(figsize=(6, 5))
     ax = fig.subplots()
-    image = ax.imshow(grid, origin="upper", cmap="viridis")   # row 0 at top, always
-    ax.set_xlabel("grid, column")
-    ax.set_ylabel("grid, row")
+    image = ax.imshow(grid, origin="upper", cmap="viridis")   # row 0 at the top, always
+    ax.set_xlabel("grid column")
+    ax.set_ylabel("grid row")
     ax.xaxis.set_major_locator(MaxNLocator(integer=True))
     ax.yaxis.set_major_locator(MaxNLocator(integer=True))
     ax.set_title(f"{title}\n{subtitle}", fontsize=9)
