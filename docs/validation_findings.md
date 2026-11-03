@@ -8,6 +8,28 @@ Run `python -m ksom.validation` to regenerate the CSV files, map arrays, figures
 and report under `output/validation/`. Use the versions in
 `requirements-reproduce.txt` with Python 3.12.14 for the reference environment.
 
+The generated [report](../output/validation/report.md),
+[run metrics](../output/validation/runs.csv), and
+[seed comparisons](../output/validation/stability.csv) are included with this
+Phase 3 submission.
+
+## Visual checks of known structures
+
+The figures below use model seed 7. Colours show the synthetic labels for visual
+inspection only; labels are not used during training. The black lines connect
+neighbouring map nodes in input-feature space.
+
+| Test case | Learned map and error curves | Observation |
+| --- | --- | --- |
+| Separated clusters | [Figure](../output/validation/separated_clusters_seed7.png) | Prototypes concentrate in the three groups, with long grid edges across the gaps. A connected map does not produce three disconnected components. |
+| Overlapping clusters | [Figure](../output/validation/overlapping_clusters_seed7.png) | The map covers the shared cloud; overlapping labels do not form clean boundaries. Low QE alone does not establish cluster separation. |
+| Nonlinear moons | [Figure](../output/validation/nonlinear_moons_seed7.png) | Prototypes follow much of the curved structure, but grid edges cross gaps and the curves show persistent topographic error. Topology preservation is imperfect. |
+| Noisy clusters | [Figure](../output/validation/noisy_clusters_seed7.png) | The grid covers the dense groups and extends towards scattered outliers. This agrees with the weaker cross-seed stability measured for this case. |
+
+Cluster separation is assessed visually here, not with an additional numerical
+cluster-separation score. These checks document where the baseline succeeds and
+where its topology is limited; they do not claim perfect recovery.
+
 ## Observed behaviour
 
 Every one of the 12 runs finishes with lower quantization error (QE) than its

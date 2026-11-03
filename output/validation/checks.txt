@@ -1,0 +1,21 @@
+Phase 3 verification - 2026-11-02
+Python 3.12.14; NumPy 2.3.5; Matplotlib 3.11.2; pytest 9.2.0
+
+Editable package installation: passed (local dependencies; no downloads).
+Full test suite: 86 passed. Includes command, training, and visualization tests.
+Command: python -B -m pytest -q -p no:cacheprovider --basetemp <local temporary directory>
+Validation command: python -B -m ksom.validation
+Configuration: 4 datasets, 600 observations each, 8x8 grid, 40 epochs, data seed 6767, model/training seeds 7,42,6767.
+
+Independent output checks passed:
+- 12 run records and 12 seed-pair stability records.
+- Saved BMUs, quantization errors, topographic errors, and occupied-node counts match recomputation from all 12 saved maps.
+- 41 history records per run; final error values agree with the summaries.
+- Fixed input data across the three model seeds for each dataset.
+- A repeated separated-clusters/seed-7 training run produced exactly identical weights in this environment.
+- All 12 runs improved QE relative to initialization.
+- Four PNGs verified and visually inspected for structure, topology limitations, labels, and legibility.
+- All source/test files parse successfully.
+- Latest ZIP source/test files preserved except the two targeted test fixes.
+
+Scope: baseline synthetic validation. Parameter sensitivity, financial-data analysis, and high-dimensional experiments are not claimed complete.

@@ -2,7 +2,7 @@ import math
 
 import numpy as np
 import pytest
-from ksom.training import exponential_decay
+from ksom.som import exponential_decay
 
 RTOL, ATOL = 1e-9, 1e-12          # record these in the README
 
