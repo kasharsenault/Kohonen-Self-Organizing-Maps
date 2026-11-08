@@ -1,4 +1,4 @@
-"""T10 package metadata; the team's original pyproject.toml stays unchanged."""
+"""Package metadata for KSOM."""
 
 from setuptools import find_packages, setup
 

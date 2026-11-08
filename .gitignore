@@ -223,3 +223,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local test environments and scratch logs
+.venv_test/
+test_output.txt

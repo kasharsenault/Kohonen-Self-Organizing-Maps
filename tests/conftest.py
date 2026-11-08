@@ -2,6 +2,7 @@ import numpy as np
 import pytest
 from ksom.som import SOM   
 
+@pytest.fixture
 def make_som():
     """Build a SOM with exact weights. weights has shape (rows, cols, features)."""
     def _make(weights):
