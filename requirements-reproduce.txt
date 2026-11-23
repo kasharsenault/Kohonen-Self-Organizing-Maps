@@ -2,4 +2,5 @@
 # Install with: python -m pip install -r requirements-reproduce.txt -e .
 numpy==2.3.5
 matplotlib==3.11.2
+scikit-learn==1.9.1
 pytest==9.2.0

@@ -1,0 +1,504 @@
+company_id,name,sector,industry,currency,observation_date,imputed_features
+A,"Agilent Technologies, Inc.",Healthcare,Diagnostics & Research,USD,2026-11-15,
+AAPL,Apple Inc.,Technology,Consumer Electronics,USD,2026-11-15,
+ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,USD,2026-11-15,"roe,debt_to_equity"
+ABNB,"Airbnb, Inc.",Consumer Cyclical,Travel Services,USD,2026-11-15,
+ABT,Abbott Laboratories,Healthcare,Medical Devices,USD,2026-11-15,
+ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,USD,2026-11-15,
+ACN,Accenture plc,Technology,Information Technology Services,USD,2026-11-15,
+ADBE,Adobe Inc.,Technology,Software - Application,USD,2026-11-15,
+ADI,"Analog Devices, Inc.",Technology,Semiconductors,USD,2026-11-15,
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,USD,2026-11-15,
+ADP,"Automatic Data Processing, Inc.",Technology,Software - Application,USD,2026-11-15,
+ADSK,"Autodesk, Inc.",Technology,Software - Application,USD,2026-11-15,
+AEE,Ameren Corporation,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+AEP,American Electric Power Company,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+AES,The AES Corporation,Utilities,Utilities - Diversified,USD,2026-11-15,
+AFL,AFLAC Incorporated,Financial Services,Insurance - Life,USD,2026-11-15,
+AIG,"American International Group, I",Financial Services,Insurance - Diversified,USD,2026-11-15,
+AIZ,"Assurant, Inc.",Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,USD,2026-11-15,
+AKAM,"Akamai Technologies, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+ALB,Albemarle Corporation,Basic Materials,Specialty Chemicals,USD,2026-11-15,earnings_growth
+ALGN,"Align Technology, Inc.",Healthcare,Medical Instruments & Supplies,USD,2026-11-15,
+ALL,Allstate Corporation (The),Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+ALLE,Allegion plc,Industrials,Security & Protection Services,USD,2026-11-15,
+AMAT,"Applied Materials, Inc.",Technology,Semiconductor Equipment & Materials,USD,2026-11-15,
+AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers,USD,2026-11-15,
+AMD,"Advanced Micro Devices, Inc.",Technology,Semiconductors,USD,2026-11-15,
+AME,"AMETEK, Inc.",Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+AMGN,Amgen Inc.,Healthcare,Drug Manufacturers - General,USD,2026-11-15,
+AMP,"Ameriprise Financial, Inc.",Financial Services,Asset Management,USD,2026-11-15,ev_ebitda
+AMT,American Tower Corporation (REI,Real Estate,REIT - Specialty,USD,2026-11-15,
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,USD,2026-11-15,
+ANET,"Arista Networks, Inc.",Technology,Computer Hardware,USD,2026-11-15,debt_to_equity
+AON,Aon plc,Financial Services,Insurance Brokers,USD,2026-11-15,
+AOS,A.O. Smith Corporation,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+APA,APA Corporation,Energy,Oil & Gas E&P,USD,2026-11-15,
+APD,"Air Products and Chemicals, Inc",Basic Materials,Specialty Chemicals,USD,2026-11-15,
+APH,Amphenol Corporation,Technology,Electronic Components,USD,2026-11-15,
+APO,"Apollo Global Management, Inc. ",Financial Services,Asset Management,USD,2026-11-15,"pe_trailing,ev_ebitda,earnings_growth"
+APP,Applovin Corporation,Communication Services,Advertising Agencies,USD,2026-11-15,
+APTV,Aptiv PLC,Consumer Cyclical,Auto Parts,USD,2026-11-15,earnings_growth
+ARE,Alexandria Real Estate Equities,Real Estate,REIT - Office,USD,2026-11-15,"pe_trailing,earnings_growth"
+ARES,Ares Management Corporation,Financial Services,Asset Management,USD,2026-11-15,ev_ebitda
+ATO,Atmos Energy Corporation,Utilities,Utilities - Regulated Gas,USD,2026-11-15,
+AVGO,Broadcom Inc.,Technology,Semiconductors,USD,2026-11-15,
+AVY,Avery Dennison Corporation,Consumer Cyclical,Packaging & Containers,USD,2026-11-15,
+AWK,"American Water Works Company, I",Utilities,Utilities - Regulated Water,USD,2026-11-15,
+AXON,"Axon Enterprise, Inc.",Industrials,Aerospace & Defense,USD,2026-11-15,earnings_growth
+AXP,American Express Company,Financial Services,Credit Services,USD,2026-11-15,ev_ebitda
+AZO,"AutoZone, Inc.",Consumer Cyclical,Auto Parts,USD,2026-11-15,"roe,debt_to_equity"
+BA,Boeing Company (The),Industrials,Aerospace & Defense,USD,2026-11-15,"roe,earnings_growth"
+BAC,Bank of America Corporation,Financial Services,Banks - Diversified,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+BALL,Ball Corporation,Consumer Cyclical,Packaging & Containers,USD,2026-11-15,earnings_growth
+BAX,Baxter International Inc.,Healthcare,Medical Instruments & Supplies,USD,2026-11-15,"pe_trailing,earnings_growth"
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,Specialty Retail,USD,2026-11-15,
+BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,USD,2026-11-15,
+BE,Bloom Energy Corporation,Industrials,Electrical Equipment & Parts,USD,2026-11-15,earnings_growth
+BEN,"Franklin Templeton, Inc.",Financial Services,Asset Management,USD,2026-11-15,
+BF-B,Brown Forman Inc,Consumer Defensive,Beverages - Wineries & Distilleries,USD,2026-11-15,
+BG,Bunge Limited,Consumer Defensive,Farm Products,USD,2026-11-15,
+BIIB,Biogen Inc.,Healthcare,Drug Manufacturers - General,USD,2026-11-15,earnings_growth
+BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,Travel Services,USD,2026-11-15,"roe,debt_to_equity"
+BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,USD,2026-11-15,
+BLK,"BlackRock, Inc.",Financial Services,Asset Management,USD,2026-11-15,
+BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General,USD,2026-11-15,
+BNY,The Bank of New York Mellon Cor,Financial Services,Banks - Diversified,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+BR,"Broadridge Financial Solutions,",Technology,Information Technology Services,USD,2026-11-15,
+BRK-B,Berkshire Hathaway Inc. New,Financial Services,Insurance - Diversified,USD,2026-11-15,
+BRO,"Brown & Brown, Inc.",Financial Services,Insurance Brokers,USD,2026-11-15,
+BSX,Boston Scientific Corporation,Healthcare,Medical Devices,USD,2026-11-15,
+BX,Blackstone Inc.,Financial Services,Asset Management,USD,2026-11-15,ev_ebitda
+BXP,"BXP, Inc.",Real Estate,REIT - Office,USD,2026-11-15,earnings_growth
+C,"Citigroup, Inc.",Financial Services,Banks - Diversified,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+CAH,"Cardinal Health, Inc.",Healthcare,Medical Distribution,USD,2026-11-15,"roe,debt_to_equity"
+CARR,Carrier Global Corporation,Industrials,Building Products & Equipment,USD,2026-11-15,"pe_trailing,earnings_growth"
+CASY,"Caseys General Stores, Inc.",Consumer Cyclical,Specialty Retail,USD,2026-11-15,
+CAT,"Caterpillar, Inc.",Industrials,Farm & Heavy Construction Machinery,USD,2026-11-15,
+CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+CBOE,"Cboe Global Markets, Inc.",Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+CBRE,CBRE Group Inc,Real Estate,Real Estate Services,USD,2026-11-15,
+CCI,Crown Castle Inc.,Real Estate,REIT - Specialty,USD,2026-11-15,"roe,debt_to_equity"
+CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,USD,2026-11-15,
+CDNS,"Cadence Design Systems, Inc.",Technology,Software - Application,USD,2026-11-15,
+CDW,CDW Corporation,Technology,Information Technology Services,USD,2026-11-15,
+CEG,Constellation Energy Corporatio,Utilities,Utilities - Independent Power Producers,USD,2026-11-15,
+CF,"CF Industries Holdings, Inc.",Basic Materials,Agricultural Inputs,USD,2026-11-15,
+CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+CHD,"Church & Dwight Company, Inc.",Consumer Defensive,Household & Personal Products,USD,2026-11-15,
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics,USD,2026-11-15,
+CHTR,"Charter Communications, Inc.",Communication Services,Telecom Services,USD,2026-11-15,earnings_growth
+CI,The Cigna Group,Healthcare,Healthcare Plans,USD,2026-11-15,
+CIEN,Ciena Corporation,Technology,Communication Equipment,USD,2026-11-15,
+CINF,Cincinnati Financial Corporatio,Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,USD,2026-11-15,
+CLX,Clorox Company (The),Consumer Defensive,Household & Personal Products,USD,2026-11-15,
+CMCSA,Comcast Corporation,Communication Services,Telecom Services,USD,2026-11-15,
+CME,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,Restaurants,USD,2026-11-15,
+CMI,Cummins Inc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+CMS,CMS Energy Corporation,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+CNC,Centene Corporation,Healthcare,Healthcare Plans,USD,2026-11-15,earnings_growth
+CNP,"CenterPoint Energy, Inc (Holdin",Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+COF,Capital One Financial Corporati,Financial Services,Credit Services,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+COHR,Coherent Corp.,Technology,Scientific & Technical Instruments,USD,2026-11-15,
+COIN,"Coinbase Global, Inc.",Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,pe_trailing
+COO,"The Cooper Companies, Inc.",Healthcare,Medical Instruments & Supplies,USD,2026-11-15,
+COP,ConocoPhillips,Energy,Oil & Gas E&P,USD,2026-11-15,
+COR,"Cencora, Inc.",Healthcare,Medical Distribution,USD,2026-11-15,earnings_growth
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,USD,2026-11-15,
+CPAY,"Corpay, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+CPRT,"Copart, Inc.",Industrials,Specialty Business Services,USD,2026-11-15,
+CPT,Camden Property Trust,Real Estate,REIT - Residential,USD,2026-11-15,
+CRH,CRH PLC,Basic Materials,Building Materials,USD,2026-11-15,
+CRL,Charles River Laboratories Inte,Healthcare,Diagnostics & Research,USD,2026-11-15,
+CRM,"Salesforce, Inc.",Technology,Software - Application,USD,2026-11-15,
+CRWD,"CrowdStrike Holdings, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,earnings_growth
+CSCO,"Cisco Systems, Inc.",Technology,Communication Equipment,USD,2026-11-15,
+CSGP,"CoStar Group, Inc.",Real Estate,Real Estate Services,USD,2026-11-15,earnings_growth
+CSX,CSX Corporation,Industrials,Railroads,USD,2026-11-15,
+CTAS,Cintas Corporation,Industrials,Specialty Business Services,USD,2026-11-15,
+CTSH,Cognizant Technology Solutions ,Technology,Information Technology Services,USD,2026-11-15,
+CVNA,Carvana Co.,Consumer Cyclical,Auto & Truck Dealerships,USD,2026-11-15,
+CVS,CVS Health Corporation,Healthcare,Healthcare Plans,USD,2026-11-15,earnings_growth
+CVX,Chevron Corporation,Energy,Oil & Gas Integrated,USD,2026-11-15,
+D,"Dominion Energy, Inc.",Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+DAL,"Delta Air Lines, Inc.",Industrials,Airlines,USD,2026-11-15,
+DASH,"DoorDash, Inc.",Consumer Cyclical,Internet Retail,USD,2026-11-15,
+DD,"DuPont de Nemours, Inc.",Basic Materials,Specialty Chemicals,USD,2026-11-15,earnings_growth
+DDOG,"Datadog, Inc.",Technology,Software - Application,USD,2026-11-15,
+DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,USD,2026-11-15,
+DECK,Deckers Outdoor Corporation,Consumer Cyclical,Footwear & Accessories,USD,2026-11-15,
+DELL,Dell Technologies Inc.,Technology,Computer Hardware,USD,2026-11-15,"roe,debt_to_equity"
+DG,Dollar General Corporation,Consumer Defensive,Discount Stores,USD,2026-11-15,
+DGX,Quest Diagnostics Incorporated,Healthcare,Diagnostics & Research,USD,2026-11-15,
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,Residential Construction,USD,2026-11-15,
+DHR,Danaher Corporation,Healthcare,Diagnostics & Research,USD,2026-11-15,
+DIS,Walt Disney Company (The),Communication Services,Entertainment,USD,2026-11-15,
+DLR,"Digital Realty Trust, Inc.",Real Estate,REIT - Specialty,USD,2026-11-15,
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores,USD,2026-11-15,
+DOC,"Healthpeak Properties, Inc.",Real Estate,REIT - Healthcare Facilities,USD,2026-11-15,earnings_growth
+DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+DOW,Dow Inc.,Basic Materials,Chemicals,USD,2026-11-15,pe_trailing
+DPZ,Domino's Pizza Inc,Consumer Cyclical,Restaurants,USD,2026-11-15,"roe,debt_to_equity"
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants,USD,2026-11-15,
+DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+DUK,Duke Energy Corporation (Holdin,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+DVA,DaVita Inc.,Healthcare,Medical Care Facilities,USD,2026-11-15,
+DVN,Devon Energy Corporation,Energy,Oil & Gas E&P,USD,2026-11-15,
+DXCM,"DexCom, Inc.",Healthcare,Medical Devices,USD,2026-11-15,
+EBAY,eBay Inc.,Consumer Cyclical,Internet Retail,USD,2026-11-15,
+ECHO,EchoStar Corporation,Communication Services,Telecom Services,USD,2026-11-15,earnings_growth
+ECL,Ecolab Inc.,Basic Materials,Specialty Chemicals,USD,2026-11-15,
+ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+EFX,"Equifax, Inc.",Industrials,Consulting Services,USD,2026-11-15,
+EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,USD,2026-11-15,ev_ebitda
+EIX,Edison International,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+EL,"Estee Lauder Companies, Inc. (T",Consumer Defensive,Household & Personal Products,USD,2026-11-15,
+ELV,"Elevance Health, Inc.",Healthcare,Healthcare Plans,USD,2026-11-15,
+EME,"EMCOR Group, Inc.",Industrials,Engineering & Construction,USD,2026-11-15,
+EMR,Emerson Electric Company,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+EOG,"EOG Resources, Inc.",Energy,Oil & Gas E&P,USD,2026-11-15,
+EQIX,"Equinix, Inc.",Real Estate,REIT - Specialty,USD,2026-11-15,
+EQT,EQT Corporation,Energy,Oil & Gas E&P,USD,2026-11-15,
+ERIE,Erie Indemnity Company,Financial Services,Insurance Brokers,USD,2026-11-15,
+ES,Eversource Energy (D/B/A),Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+ESS,"Essex Property Trust, Inc.",Real Estate,REIT - Residential,USD,2026-11-15,
+ETN,"Eaton Corporation, PLC",Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+ETR,Entergy Corporation,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+EVRG,"Evergy, Inc.",Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+EW,Edwards Lifesciences Corporatio,Healthcare,Medical Devices,USD,2026-11-15,
+EXC,Exelon Corporation,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+EXE,Expand Energy Corporation,Energy,Oil & Gas E&P,USD,2026-11-15,
+EXPD,Expeditors International of Was,Industrials,Integrated Freight & Logistics,USD,2026-11-15,
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,Travel Services,USD,2026-11-15,
+EXR,Extra Space Storage Inc,Real Estate,REIT - Industrial,USD,2026-11-15,
+F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,USD,2026-11-15,pe_trailing
+FANG,"Diamondback Energy, Inc.",Energy,Oil & Gas E&P,USD,2026-11-15,
+FAST,Fastenal Company,Industrials,Industrial Distribution,USD,2026-11-15,
+FCX,"Freeport-McMoRan, Inc.",Basic Materials,Copper,USD,2026-11-15,
+FDS,FactSet Research Systems Inc.,Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+FDX,FedEx Corporation,Industrials,Integrated Freight & Logistics,USD,2026-11-15,
+FDXF,"FedEx Freight Holding Company, ",Industrials,Integrated Freight & Logistics,USD,2026-11-15,"debt_to_equity,beta"
+FE,FirstEnergy Corp.,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+FERG,Ferguson Enterprises Inc.,Industrials,Industrial Distribution,USD,2026-11-15,roe
+FFIV,"F5, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+FICO,Fair Isaac Corporation,Technology,Software - Application,USD,2026-11-15,"roe,debt_to_equity"
+FIS,Fidelity National Information S,Technology,Information Technology Services,USD,2026-11-15,
+FISV,"Fiserv, Inc.",,,USD,2026-11-15,"pe_trailing,ev_ebitda,roe,profit_margin,revenue_growth,earnings_growth,debt_to_equity,beta"
+FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+FIX,"Comfort Systems USA, Inc.",Industrials,Engineering & Construction,USD,2026-11-15,
+FLEX,Flex Ltd.,Technology,Electronic Components,USD,2026-11-15,
+FOX,Fox Corporation,Communication Services,Entertainment,USD,2026-11-15,
+FOXA,Fox Corporation,Communication Services,Entertainment,USD,2026-11-15,
+FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,USD,2026-11-15,
+FSLR,"First Solar, Inc.",Technology,Solar,USD,2026-11-15,
+FTNT,"Fortinet, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+FTV,Fortive Corporation,Technology,Scientific & Technical Instruments,USD,2026-11-15,
+GD,General Dynamics Corporation,Industrials,Aerospace & Defense,USD,2026-11-15,
+GDDY,GoDaddy Inc.,Technology,Software - Infrastructure,USD,2026-11-15,"roe,debt_to_equity"
+GE,GE Aerospace,Industrials,Aerospace & Defense,USD,2026-11-15,
+GEHC,GE HealthCare Technologies Inc.,Healthcare,Medical Devices,USD,2026-11-15,
+GEN,Gen Digital Inc.,Technology,Software - Infrastructure,USD,2026-11-15,
+GEV,GE Vernova Inc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General,USD,2026-11-15,pe_trailing
+GIS,"General Mills, Inc.",Consumer Defensive,Packaged Foods,USD,2026-11-15,pe_trailing
+GL,Globe Life Inc.,Financial Services,Insurance - Life,USD,2026-11-15,
+GLW,Corning Incorporated,Technology,Electronic Components,USD,2026-11-15,
+GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,USD,2026-11-15,
+GNRC,Generac Holdlings Inc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+GOOG,Alphabet Inc.,Communication Services,Internet Content & Information,USD,2026-11-15,
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,USD,2026-11-15,
+GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,USD,2026-11-15,
+GPN,Global Payments Inc.,Industrials,Specialty Business Services,USD,2026-11-15,
+GRMN,Garmin Ltd.,Technology,Scientific & Technical Instruments,USD,2026-11-15,
+GS,"Goldman Sachs Group, Inc. (The)",Financial Services,Capital Markets,USD,2026-11-15,ev_ebitda
+GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,USD,2026-11-15,
+HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,USD,2026-11-15,
+HAS,"Hasbro, Inc.",Consumer Cyclical,Leisure,USD,2026-11-15,
+HBAN,Huntington Bancshares Incorpora,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+HCA,"HCA Healthcare, Inc.",Healthcare,Medical Care Facilities,USD,2026-11-15,"roe,debt_to_equity"
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,Home Improvement Retail,USD,2026-11-15,
+HIG,"The Hartford Insurance Group, I",Financial Services,Insurance - Diversified,USD,2026-11-15,
+HII,"Huntington Ingalls Industries, ",Industrials,Aerospace & Defense,USD,2026-11-15,
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Lodging,USD,2026-11-15,"roe,debt_to_equity"
+HON,Honeywell International Inc.,Industrials,Conglomerates,USD,2026-11-15,
+HONA,Honeywell Aerospace Inc.,Industrials,Aerospace & Defense,USD,2026-11-15,"roe,debt_to_equity,beta"
+HOOD,"Robinhood Markets, Inc.",Financial Services,Capital Markets,USD,2026-11-15,ev_ebitda
+HPE,Hewlett Packard Enterprise Comp,Technology,Communication Equipment,USD,2026-11-15,
+HPQ,HP Inc.,Technology,Computer Hardware,USD,2026-11-15,"roe,debt_to_equity"
+HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,USD,2026-11-15,
+HSIC,"Henry Schein, Inc.",Healthcare,Medical Distribution,USD,2026-11-15,
+HST,"Host Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel,USD,2026-11-15,
+HSY,The Hershey Company,Consumer Defensive,Confectioners,USD,2026-11-15,
+HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,USD,2026-11-15,
+HUM,Humana Inc.,Healthcare,Healthcare Plans,USD,2026-11-15,
+HWM,Howmet Aerospace Inc.,Industrials,Aerospace & Defense,USD,2026-11-15,
+IBKR,"Interactive Brokers Group, Inc.",Financial Services,Capital Markets,USD,2026-11-15,ev_ebitda
+IBM,International Business Machines,Technology,Information Technology Services,USD,2026-11-15,
+ICE,Intercontinental Exchange Inc.,Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,Diagnostics & Research,USD,2026-11-15,
+IEX,IDEX Corporation,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+IFF,International Flavors & Fragran,Basic Materials,Specialty Chemicals,USD,2026-11-15,earnings_growth
+ILMN,"Illumina, Inc.",Healthcare,Diagnostics & Research,USD,2026-11-15,
+INCY,Incyte Corporation,Healthcare,Biotechnology,USD,2026-11-15,earnings_growth
+INTC,Intel Corporation,Technology,Semiconductors,USD,2026-11-15,pe_trailing
+INTU,Intuit Inc.,Technology,Software - Application,USD,2026-11-15,
+INVH,Invitation Homes Inc.,Real Estate,REIT - Residential,USD,2026-11-15,
+IP,International Paper Company,Consumer Cyclical,Packaging & Containers,USD,2026-11-15,"pe_trailing,earnings_growth"
+IQV,"IQVIA Holdings, Inc.",Healthcare,Diagnostics & Research,USD,2026-11-15,
+IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+IRM,Iron Mountain Incorporated (Del,Real Estate,REIT - Specialty,USD,2026-11-15,"roe,debt_to_equity"
+ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,USD,2026-11-15,debt_to_equity
+IT,"Gartner, Inc.",Technology,Information Technology Services,USD,2026-11-15,debt_to_equity
+ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+IVZ,Invesco Ltd,Financial Services,Asset Management,USD,2026-11-15,pe_trailing
+J,Jacobs Solutions Inc.,Industrials,Engineering & Construction,USD,2026-11-15,
+JBHT,"J.B. Hunt Transport Services, I",Industrials,Integrated Freight & Logistics,USD,2026-11-15,
+JBL,Jabil Inc.,Technology,Electronic Components,USD,2026-11-15,
+JCI,Johnson Controls International ,Industrials,Building Products & Equipment,USD,2026-11-15,
+JKHY,"Jack Henry & Associates, Inc.",Technology,Information Technology Services,USD,2026-11-15,
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,USD,2026-11-15,
+JPM,JP Morgan Chase & Co.,Financial Services,Banks - Diversified,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,USD,2026-11-15,
+KEY,KeyCorp,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+KEYS,Keysight Technologies Inc.,Technology,Scientific & Technical Instruments,USD,2026-11-15,
+KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,USD,2026-11-15,pe_trailing
+KIM,Kimco Realty Corporation (HC),Real Estate,REIT - Retail,USD,2026-11-15,
+KKR,KKR & Co. Inc.,Financial Services,Asset Management,USD,2026-11-15,ev_ebitda
+KLAC,KLA Corporation,Technology,Semiconductor Equipment & Materials,USD,2026-11-15,
+KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,USD,2026-11-15,
+KMI,"Kinder Morgan, Inc.",Energy,Oil & Gas Midstream,USD,2026-11-15,
+KO,Coca-Cola Company (The),Consumer Defensive,Beverages - Non-Alcoholic,USD,2026-11-15,
+KR,Kroger Company (The),Consumer Defensive,Grocery Stores,USD,2026-11-15,
+L,Loews Corporation,Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+LDOS,"Leidos Holdings, Inc.",Technology,Information Technology Services,USD,2026-11-15,
+LEN,Lennar Corporation,Consumer Cyclical,Residential Construction,USD,2026-11-15,
+LH,Labcorp Holdings Inc.,Healthcare,Diagnostics & Research,USD,2026-11-15,
+LHX,"L3Harris Technologies, Inc.",Industrials,Aerospace & Defense,USD,2026-11-15,
+LII,"Lennox International, Inc.",Industrials,Building Products & Equipment,USD,2026-11-15,
+LIN,Linde plc,Basic Materials,Specialty Chemicals,USD,2026-11-15,
+LITE,Lumentum Holdings Inc.,Technology,Communication Equipment,USD,2026-11-15,pe_trailing
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,USD,2026-11-15,
+LMT,Lockheed Martin Corporation,Industrials,Aerospace & Defense,USD,2026-11-15,
+LNT,Alliant Energy Corporation,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,USD,2026-11-15,"roe,debt_to_equity"
+LRCX,Lam Research Corporation,Technology,Semiconductor Equipment & Materials,USD,2026-11-15,
+LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,USD,2026-11-15,
+LUV,Southwest Airlines Company,Industrials,Airlines,USD,2026-11-15,
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,Resorts & Casinos,USD,2026-11-15,debt_to_equity
+LYB,LyondellBasell Industries NV,Basic Materials,Specialty Chemicals,USD,2026-11-15,earnings_growth
+LYV,"Live Nation Entertainment, Inc.",Communication Services,Entertainment,USD,2026-11-15,pe_trailing
+MA,Mastercard Incorporated,Financial Services,Credit Services,USD,2026-11-15,
+MAA,Mid-America Apartment Communiti,Real Estate,REIT - Residential,USD,2026-11-15,
+MAR,Marriott International,Consumer Cyclical,Lodging,USD,2026-11-15,"roe,debt_to_equity"
+MAS,Masco Corporation,Industrials,Building Products & Equipment,USD,2026-11-15,"roe,debt_to_equity"
+MCD,McDonald's Corporation,Consumer Cyclical,Restaurants,USD,2026-11-15,"roe,debt_to_equity"
+MCHP,Microchip Technology Incorporat,Technology,Semiconductors,USD,2026-11-15,
+MCK,McKesson Corporation,Healthcare,Medical Distribution,USD,2026-11-15,"roe,debt_to_equity"
+MCO,Moody's Corporation,Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,USD,2026-11-15,
+MDT,Medtronic plc.,Healthcare,Medical Devices,USD,2026-11-15,
+MET,"MetLife, Inc.",Financial Services,Insurance - Life,USD,2026-11-15,
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,USD,2026-11-15,
+MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,USD,2026-11-15,earnings_growth
+MKC,"McCormick & Company, Incorporat",Consumer Defensive,Packaged Foods,USD,2026-11-15,
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,Building Materials,USD,2026-11-15,
+MMM,3M Company,Industrials,Conglomerates,USD,2026-11-15,
+MNST,Monster Beverage Corporation,Consumer Defensive,Beverages - Non-Alcoholic,USD,2026-11-15,
+MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,USD,2026-11-15,"roe,debt_to_equity"
+MOS,Mosaic Company (The),Basic Materials,Agricultural Inputs,USD,2026-11-15,"pe_trailing,earnings_growth"
+MPC,Marathon Petroleum Corporation,Energy,Oil & Gas Refining & Marketing,USD,2026-11-15,
+MPWR,"Monolithic Power Systems, Inc.",Technology,Semiconductors,USD,2026-11-15,
+MRK,"Merck & Company, Inc.",Healthcare,Drug Manufacturers - General,USD,2026-11-15,
+MRNA,"Moderna, Inc.",Healthcare,Biotechnology,USD,2026-11-15,"pe_trailing,earnings_growth"
+MRSH,Marsh,Financial Services,Insurance Brokers,USD,2026-11-15,
+MRVL,"Marvell Technology, Inc.",Technology,Semiconductors,USD,2026-11-15,
+MS,Morgan Stanley,Financial Services,Capital Markets,USD,2026-11-15,ev_ebitda
+MSCI,MSCI Inc.,Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,"roe,debt_to_equity"
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,USD,2026-11-15,
+MSI,"Motorola Solutions, Inc.",Technology,Communication Equipment,USD,2026-11-15,
+MTB,M&T Bank Corporation,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+MTD,"Mettler-Toledo International, I",Healthcare,Diagnostics & Research,USD,2026-11-15,roe
+MU,"Micron Technology, Inc.",Technology,Semiconductors,USD,2026-11-15,
+NCLH,Norwegian Cruise Line Holdings ,Consumer Cyclical,Travel Services,USD,2026-11-15,
+NDAQ,"Nasdaq, Inc.",Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+NDSN,Nordson Corporation,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+NEE,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+NEM,Newmont Corporation,Basic Materials,Gold,USD,2026-11-15,
+NFLX,"Netflix, Inc.",Communication Services,Entertainment,USD,2026-11-15,
+NI,NiSource Inc,Utilities,Utilities - Regulated Gas,USD,2026-11-15,
+NKE,"Nike, Inc.",Consumer Cyclical,Footwear & Accessories,USD,2026-11-15,
+NOC,Northrop Grumman Corporation,Industrials,Aerospace & Defense,USD,2026-11-15,
+NOW,"ServiceNow, Inc.",Technology,Software - Application,USD,2026-11-15,
+NRG,"NRG Energy, Inc.",Utilities,Utilities - Independent Power Producers,USD,2026-11-15,
+NSC,Norfolk Southern Corporation,Industrials,Railroads,USD,2026-11-15,
+NTAP,"NetApp, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+NTRS,Northern Trust Corporation,Financial Services,Asset Management,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+NUE,Nucor Corporation,Basic Materials,Steel,USD,2026-11-15,
+NVDA,NVIDIA Corporation,Technology,Semiconductors,USD,2026-11-15,
+NVR,"NVR, Inc.",Consumer Cyclical,Residential Construction,USD,2026-11-15,
+NWS,News Corporation,Communication Services,Entertainment,USD,2026-11-15,
+NWSA,News Corporation,Communication Services,Entertainment,USD,2026-11-15,
+NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,USD,2026-11-15,
+O,Realty Income Corporation,Real Estate,REIT - Retail,USD,2026-11-15,
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,Trucking,USD,2026-11-15,
+OKE,"ONEOK, Inc.",Energy,Oil & Gas Midstream,USD,2026-11-15,
+OKTA,"Okta, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+OMC,Omnicom Group Inc.,Communication Services,Advertising Agencies,USD,2026-11-15,
+ON,ON Semiconductor Corporation,Technology,Semiconductors,USD,2026-11-15,
+ORCL,Oracle Corporation,Technology,Software - Infrastructure,USD,2026-11-15,
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,Auto Parts,USD,2026-11-15,"roe,debt_to_equity"
+OTIS,Otis Worldwide Corporation,Industrials,Specialty Industrial Machinery,USD,2026-11-15,"roe,debt_to_equity"
+OXY,Occidental Petroleum Corporatio,Energy,Oil & Gas E&P,USD,2026-11-15,
+P,"Everpure, Inc.",Technology,Computer Hardware,USD,2026-11-15,
+PANW,"Palo Alto Networks, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,earnings_growth
+PAYX,"Paychex, Inc.",Technology,Software - Application,USD,2026-11-15,
+PCAR,PACCAR Inc.,Industrials,Farm & Heavy Construction Machinery,USD,2026-11-15,
+PCG,Pacific Gas & Electric Co.,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+PEG,Public Service Enterprise Group,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+PEP,"Pepsico, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,USD,2026-11-15,
+PFE,"Pfizer, Inc.",Healthcare,Drug Manufacturers - General,USD,2026-11-15,
+PFG,Principal Financial Group Inc,Financial Services,Asset Management,USD,2026-11-15,
+PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,USD,2026-11-15,
+PGR,Progressive Corporation (The),Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+PHM,"PulteGroup, Inc.",Consumer Cyclical,Residential Construction,USD,2026-11-15,
+PKG,Packaging Corporation of Americ,Consumer Cyclical,Packaging & Containers,USD,2026-11-15,
+PLD,"Prologis, Inc.",Real Estate,REIT - Industrial,USD,2026-11-15,
+PLTR,Palantir Technologies Inc.,Technology,Software - Infrastructure,USD,2026-11-15,
+PM,Philip Morris International Inc,Consumer Defensive,Tobacco,USD,2026-11-15,"roe,debt_to_equity"
+PNC,"PNC Financial Services Group, I",Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+PNR,Pentair plc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+PNW,Pinnacle West Capital Corporati,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+PODD,Insulet Corporation,Healthcare,Medical Devices,USD,2026-11-15,
+PPG,"PPG Industries, Inc.",Basic Materials,Specialty Chemicals,USD,2026-11-15,
+PPL,PPL Corporation,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+PRU,"Prudential Financial, Inc.",Financial Services,Insurance - Life,USD,2026-11-15,
+PSA,Public Storage,Real Estate,REIT - Industrial,USD,2026-11-15,
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,USD,2026-11-15,
+PTC,PTC Inc.,Technology,Software - Application,USD,2026-11-15,
+PWR,"Quanta Services, Inc.",Industrials,Engineering & Construction,USD,2026-11-15,
+PYPL,"PayPal Holdings, Inc.",Financial Services,Credit Services,USD,2026-11-15,
+Q,"Qnity Electronics, Inc.",Technology,Semiconductor Equipment & Materials,USD,2026-11-15,beta
+QCOM,QUALCOMM Incorporated,Technology,Semiconductors,USD,2026-11-15,earnings_growth
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services,USD,2026-11-15,
+RDDT,"Reddit, Inc.",Communication Services,Internet Content & Information,USD,2026-11-15,
+REG,Regency Centers Corporation,Real Estate,REIT - Retail,USD,2026-11-15,
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,Biotechnology,USD,2026-11-15,
+RF,Regions Financial Corporation,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+RJF,"Raymond James Financial, Inc.",Financial Services,Asset Management,USD,2026-11-15,ev_ebitda
+RL,Ralph Lauren Corporation,Consumer Cyclical,Apparel Manufacturing,USD,2026-11-15,
+RMD,ResMed Inc.,Healthcare,Medical Instruments & Supplies,USD,2026-11-15,
+ROK,"Rockwell Automation, Inc.",Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+ROL,"Rollins, Inc.",Consumer Cyclical,Personal Services,USD,2026-11-15,
+ROP,"Roper Technologies, Inc.",Technology,Software - Application,USD,2026-11-15,
+ROST,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail,USD,2026-11-15,
+RSG,"Republic Services, Inc.",Industrials,Waste Management,USD,2026-11-15,
+RTX,RTX Corporation,Industrials,Aerospace & Defense,USD,2026-11-15,
+RVTY,"Revvity, Inc.",Healthcare,Diagnostics & Research,USD,2026-11-15,
+SBAC,SBA Communications Corporation,Real Estate,REIT - Specialty,USD,2026-11-15,"roe,debt_to_equity"
+SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants,USD,2026-11-15,"roe,debt_to_equity"
+SCHW,Charles Schwab Corporation (The,Financial Services,Capital Markets,USD,2026-11-15,ev_ebitda
+SHW,Sherwin-Williams Company (The),Basic Materials,Specialty Chemicals,USD,2026-11-15,
+SJM,The J.M. Smucker Company,Consumer Defensive,Packaged Foods,USD,2026-11-15,earnings_growth
+SKYD,Skydance Corporation,Communication Services,Entertainment,USD,2026-11-15,"pe_trailing,earnings_growth"
+SLB,SLB Limited,Energy,Oil & Gas Equipment & Services,USD,2026-11-15,
+SMCI,"Super Micro Computer, Inc.",Technology,Computer Hardware,USD,2026-11-15,
+SNA,Snap-On Incorporated,Industrials,Tools & Accessories,USD,2026-11-15,
+SNDK,Sandisk Corporation,Technology,Computer Hardware,USD,2026-11-15,beta
+SNPS,"Synopsys, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+SO,Southern Company (The),Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+SOLV,Solventum Corporation,Healthcare,Medical Instruments & Supplies,USD,2026-11-15,earnings_growth
+SPG,"Simon Property Group, Inc.",Real Estate,REIT - Retail,USD,2026-11-15,
+SPGI,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges,USD,2026-11-15,
+SRE,DBA Sempra,Utilities,Utilities - Diversified,USD,2026-11-15,
+STE,STERIS plc (Ireland),Healthcare,Medical Devices,USD,2026-11-15,
+STLD,"Steel Dynamics, Inc.",Basic Materials,Steel,USD,2026-11-15,
+STT,State Street Corporation,Financial Services,Asset Management,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+STX,Seagate Technology Holdings PLC,Technology,Computer Hardware,USD,2026-11-15,
+STZ,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Brewers,USD,2026-11-15,
+SW,Smurfit WestRock plc,Consumer Cyclical,Packaging & Containers,USD,2026-11-15,
+SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,USD,2026-11-15,
+SWKS,"Skyworks Solutions, Inc.",Technology,Semiconductors,USD,2026-11-15,
+SYF,Synchrony Financial,Financial Services,Credit Services,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+SYK,Stryker Corporation,Healthcare,Medical Devices,USD,2026-11-15,
+SYY,Sysco Corporation,Consumer Defensive,Food Distribution,USD,2026-11-15,
+T,AT&T Inc.,Communication Services,Telecom Services,USD,2026-11-15,
+TDG,Transdigm Group Incorporated,Industrials,Aerospace & Defense,USD,2026-11-15,"roe,debt_to_equity"
+TDY,Teledyne Technologies Incorpora,Technology,Scientific & Technical Instruments,USD,2026-11-15,
+TECH,Bio-Techne Corp,Healthcare,Biotechnology,USD,2026-11-15,
+TEL,TE Connectivity plc,Technology,Electronic Components,USD,2026-11-15,
+TER,"Teradyne, Inc.",Technology,Semiconductor Equipment & Materials,USD,2026-11-15,
+TFC,Truist Financial Corporation,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+TGT,Target Corporation,Consumer Defensive,Discount Stores,USD,2026-11-15,
+TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,Apparel Retail,USD,2026-11-15,
+TKO,"TKO Group Holdings, Inc.",Communication Services,Entertainment,USD,2026-11-15,
+TMO,Thermo Fisher Scientific Inc,Healthcare,Diagnostics & Research,USD,2026-11-15,
+TMUS,"T-Mobile US, Inc.",Communication Services,Telecom Services,USD,2026-11-15,
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas E&P,USD,2026-11-15,
+TPR,"Tapestry, Inc.",Consumer Cyclical,Luxury Goods,USD,2026-11-15,
+TRGP,"Targa Resources, Inc.",Energy,Oil & Gas Midstream,USD,2026-11-15,
+TRMB,Trimble Inc.,Technology,Scientific & Technical Instruments,USD,2026-11-15,pe_trailing
+TROW,"T. Rowe Price Group, Inc.",Financial Services,Asset Management,USD,2026-11-15,
+TRV,"The Travelers Companies, Inc.",Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+TSCO,Tractor Supply Company,Consumer Cyclical,Specialty Retail,USD,2026-11-15,
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,USD,2026-11-15,
+TSN,"Tyson Foods, Inc.",Consumer Defensive,Farm Products,USD,2026-11-15,
+TT,Trane Technologies plc,Industrials,Building Products & Equipment,USD,2026-11-15,
+TTWO,"Take-Two Interactive Software, ",Communication Services,Electronic Gaming & Multimedia,USD,2026-11-15,"pe_trailing,earnings_growth"
+TWLO,Twilio Inc.,Technology,Software - Infrastructure,USD,2026-11-15,
+TXN,Texas Instruments Incorporated,Technology,Semiconductors,USD,2026-11-15,
+TXT,Textron Inc.,Industrials,Aerospace & Defense,USD,2026-11-15,
+TYL,"Tyler Technologies, Inc.",Technology,Software - Application,USD,2026-11-15,
+UAL,"United Airlines Holdings, Inc.",Industrials,Airlines,USD,2026-11-15,
+UBER,"Uber Technologies, Inc.",Technology,Software - Application,USD,2026-11-15,
+UDR,"UDR, Inc.",Real Estate,REIT - Residential,USD,2026-11-15,
+UHS,"Universal Health Services, Inc.",Healthcare,Medical Care Facilities,USD,2026-11-15,
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,Specialty Retail,USD,2026-11-15,
+UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,USD,2026-11-15,
+UNP,Union Pacific Corporation,Industrials,Railroads,USD,2026-11-15,
+UPS,"United Parcel Service, Inc.",Industrials,Integrated Freight & Logistics,USD,2026-11-15,
+URI,"United Rentals, Inc.",Industrials,Rental & Leasing Services,USD,2026-11-15,
+USB,U.S. Bancorp,Financial Services,Banks - Regional,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+V,Visa Inc.,Financial Services,Credit Services,USD,2026-11-15,
+VEEV,Veeva Systems Inc.,Healthcare,Health Information Services,USD,2026-11-15,
+VICI,VICI Properties Inc.,Real Estate,REIT - Diversified,USD,2026-11-15,
+VLO,Valero Energy Corporation,Energy,Oil & Gas Refining & Marketing,USD,2026-11-15,
+VLTO,Veralto Corp,Industrials,Pollution & Treatment Controls,USD,2026-11-15,
+VMC,Vulcan Materials Company (Holdi,Basic Materials,Building Materials,USD,2026-11-15,
+VMRK,Vivmark Residential,Real Estate,REIT - Residential,USD,2026-11-15,"pe_trailing,earnings_growth"
+VRSK,"Verisk Analytics, Inc.",Industrials,Consulting Services,USD,2026-11-15,"roe,debt_to_equity"
+VRSN,"VeriSign, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,"roe,debt_to_equity"
+VRT,"Vertiv Holdings, LLC",Industrials,Electrical Equipment & Parts,USD,2026-11-15,
+VRTX,Vertex Pharmaceuticals Incorpor,Healthcare,Biotechnology,USD,2026-11-15,
+VST,Vistra Corp.,Utilities,Utilities - Independent Power Producers,USD,2026-11-15,
+VTR,"Ventas, Inc.",Real Estate,REIT - Healthcare Facilities,USD,2026-11-15,
+VTRS,Viatris Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,USD,2026-11-15,"pe_trailing,earnings_growth"
+VYLR,Vylor Inc.,Financial Services,Shell Companies,USD,2026-11-15,earnings_growth
+VZ,Verizon Communications Inc.,Communication Services,Telecom Services,USD,2026-11-15,
+WAB,Westinghouse Air Brake Technolo,Industrials,Railroads,USD,2026-11-15,
+WAT,Waters Corporation,Healthcare,Diagnostics & Research,USD,2026-11-15,
+WDAY,"Workday, Inc.",Technology,Software - Application,USD,2026-11-15,
+WDC,Western Digital Corporation,Technology,Computer Hardware,USD,2026-11-15,
+WEC,"WEC Energy Group, Inc.",Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+WELL,Welltower Inc.,Real Estate,REIT - Healthcare Facilities,USD,2026-11-15,
+WFC,Wells Fargo & Company,Financial Services,Banks - Diversified,USD,2026-11-15,"ev_ebitda,debt_to_equity"
+WM,"Waste Management, Inc.",Industrials,Waste Management,USD,2026-11-15,
+WMB,"Williams Companies, Inc. (The)",Energy,Oil & Gas Midstream,USD,2026-11-15,
+WMT,Walmart Inc.,Consumer Defensive,Discount Stores,USD,2026-11-15,
+WRB,W.R. Berkley Corporation,Financial Services,Insurance - Property & Casualty,USD,2026-11-15,
+WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,Specialty Retail,USD,2026-11-15,
+WST,"West Pharmaceutical Services, I",Healthcare,Medical Instruments & Supplies,USD,2026-11-15,
+WTW,Willis Towers Watson Public Lim,Financial Services,Insurance Brokers,USD,2026-11-15,
+WY,Weyerhaeuser Company,Real Estate,REIT - Specialty,USD,2026-11-15,
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,Resorts & Casinos,USD,2026-11-15,"roe,debt_to_equity"
+XEL,Xcel Energy Inc.,Utilities,Utilities - Regulated Electric,USD,2026-11-15,
+XOM,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,USD,2026-11-15,
+XYL,Xylem Inc.,Industrials,Specialty Industrial Machinery,USD,2026-11-15,
+XYZ,"Block, Inc.",Technology,Software - Infrastructure,USD,2026-11-15,
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,Restaurants,USD,2026-11-15,"roe,debt_to_equity"
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,Medical Devices,USD,2026-11-15,
+ZBRA,Zebra Technologies Corporation,Technology,Communication Equipment,USD,2026-11-15,
+ZTS,Zoetis Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,USD,2026-11-15,
