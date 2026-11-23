@@ -1,3 +1,4 @@
+import argparse
 from pathlib import Path
 from datetime import date
 from io import StringIO
@@ -36,8 +37,9 @@ PAUSE_SECONDS = 0.2          # be polite to Yahoo; avoids rate limiting
 def get_sp500_tickers() -> list[str]:
     """Current S&P 500 constituents from Wikipedia, in yfinance format."""
     headers = {"User-Agent": "Mozilla/5.0"}
-    html = requests.get(SP500_WIKI_URL, headers=headers, timeout=30).text
-    df = pd.read_html(StringIO(html))[0]
+    response = requests.get(SP500_WIKI_URL, headers=headers, timeout=30)
+    response.raise_for_status()
+    df = pd.read_html(StringIO(response.text), flavor="lxml")[0]
     # Wikipedia writes BRK.B; yfinance needs BRK-B
     tickers = df["Symbol"].str.replace(".", "-", regex=False).tolist()
     return sorted(set(tickers))
@@ -82,6 +84,8 @@ def build_feature_table(raw: pd.DataFrame, observation_date: str):
 
     X and metadata share the same row order.
     """
+    if raw.empty:
+        raise ValueError("No company data was fetched")
     check_duplicates(raw)
     raw = raw.reset_index(drop=True)
 
@@ -95,6 +99,8 @@ def build_feature_table(raw: pd.DataFrame, observation_date: str):
         print(f"Dropping features missing for >{MAX_MISSING_FRACTION:.0%} of companies: {too_sparse}")
         X_raw = X_raw.drop(columns=too_sparse)
         feature_names = [f for f in feature_names if f not in too_sparse]
+    if not feature_names:
+        raise ValueError("No features have enough data to scale")
 
     # Report every remaining gap for the data dictionary
     gaps = X_raw.isna()
@@ -121,7 +127,18 @@ def build_feature_table(raw: pd.DataFrame, observation_date: str):
     return X, metadata, feature_names, scaler, {"observation_date": observation_date}
 
 
-def main(observation_date: str | None = None):
+def save_outputs(X, metadata, feature_names, failed, output=OUTPUT_DIR):
+    """Save the scaled features and metadata in the same ticker order."""
+    output = Path(output)
+    output.mkdir(parents=True, exist_ok=True)
+    features = pd.DataFrame(X, columns=feature_names)
+    features.insert(0, "company_id", metadata["company_id"].to_numpy())
+    features.to_csv(output / "sp500_X_scaled.csv", index=False)
+    metadata.to_csv(output / "sp500_metadata.csv", index=False)
+    failed.to_csv(output / "sp500_failed.csv", index=False)
+
+
+def main(observation_date: str | None = None, output=OUTPUT_DIR):
     observation_date = observation_date or date.today().isoformat()
 
     tickers = get_sp500_tickers()
@@ -132,14 +149,15 @@ def main(observation_date: str | None = None):
 
     X, metadata, feature_names, scaler, data_dates = build_feature_table(raw, observation_date)
 
-    save_outputs(X, metadata, feature_names, failed)
-    print(f"Saved to: {OUTPUT_DIR.resolve()}")
+    save_outputs(X, metadata, feature_names, failed, output)
+    print(f"Saved to: {Path(output).resolve()}")
 
     counts = (
         metadata["imputed_features"]
         .dropna()
         .str.split(",")
         .explode()
+        .replace("", np.nan)
         .value_counts()
     )
     print("Imputed count per feature:")
@@ -151,4 +169,7 @@ def main(observation_date: str | None = None):
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Fetch and scale S&P 500 company data.")
+    parser.add_argument("--output", type=Path, default=OUTPUT_DIR)
+    args = parser.parse_args()
+    main(output=args.output)

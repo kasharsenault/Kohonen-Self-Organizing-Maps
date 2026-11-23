@@ -13,5 +13,5 @@ setup(
     install_requires=["numpy>=1.24", "matplotlib>=3.7"],
     extras_require={"test": ["pytest>=7"],
                     "comparison": ["scikit-learn>=1.3"],
-                    "market": ["yfinance>=0.2"]},
+                    "market": ["yfinance>=0.2", "pandas", "requests", "lxml", "scikit-learn>=1.3"]},
 )

@@ -1,11 +1,13 @@
 """T12: reproducible SOM sensitivity study and K-means/PCA comparisons.
 
 Run with ``python -m ksom.comparison`` (requires the comparison extra).
-All metrics describe fixed synthetic data in sample; no tuning/test split is used.
+All metrics describe fixed data in sample; no tuning/test split is used.
 """
 
 import argparse
+import csv
 from dataclasses import asdict, dataclass, replace
+from pathlib import Path
 import numpy as np
 from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
@@ -15,6 +17,7 @@ from threadpoolctl import threadpool_limits
 from .datasets import generate_datasets
 from .demo import positive_int
 from .som import SOM
+from .validation import write_csv
 
 
 @dataclass(frozen=True)
@@ -74,7 +77,8 @@ def _record(dataset, method, setting, seed=None, **metrics):
     return row
 
 
-def run_comparison(samples=300, epochs=40, seeds=(7, 42, 6767), data_seed=6767):
+def run_comparison(samples=300, epochs=40, seeds=(7, 42, 6767), data_seed=6767,
+                   financial_data=None):
     if samples < 6 or epochs < 1:
         raise ValueError("samples must be at least 6 and epochs must be positive")
     if len(seeds) < 2 or len(set(seeds)) != len(seeds):
@@ -82,12 +86,24 @@ def run_comparison(samples=300, epochs=40, seeds=(7, 42, 6767), data_seed=6767):
     if data_seed < 0 or any(s < 0 for s in seeds):
         raise ValueError("seeds must be nonnegative")
     settings = parameter_settings(epochs)
-    datasets = generate_datasets(samples, data_seed)
-    neighbours = min(10, (samples - 1) // 2)
+    if financial_data is None:
+        datasets = generate_datasets(samples, data_seed)
+    else:
+        with Path(financial_data).open(newline="", encoding="utf-8") as stream:
+            reader = csv.reader(stream)
+            header = next(reader, [])
+            if len(header) < 3 or header[0] != "company_id":
+                raise ValueError("Expected a company_id column and at least two features")
+            data = np.array([row[1:] for row in reader], dtype=float)
+        if (data.ndim != 2 or data.shape[1] != len(header) - 1 or len(data) < 6
+                or not np.isfinite(data).all()):
+            raise ValueError("Financial data must contain at least six rows of finite features")
+        datasets = {"sp500": (data, None)}
     records = []
     # Limit BLAS/OpenMP overhead and make the execution policy explicit.
     with threadpool_limits(limits=1):
         for name, (data, _) in datasets.items():
+            neighbours = min(10, (len(data) - 1) // 2)
             for setting in settings:
                 params = asdict(setting)
                 for key in ("name", "rows", "cols"):
@@ -155,12 +171,21 @@ def main():
     parser.add_argument("--epochs", type=positive_int, default=40)
     parser.add_argument("--seeds", type=int, nargs="+", default=[7, 42, 6767])
     parser.add_argument("--data-seed", type=int, default=6767)
+    parser.add_argument("--financial-data", type=Path, help="run on a T13 scaled feature CSV instead")
+    parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if args.samples < 6 or args.data_seed < 0 or any(s < 0 for s in args.seeds):
         parser.error("samples must be at least 6; seeds must be nonnegative")
     if len(args.seeds) < 2 or len(set(args.seeds)) != len(args.seeds):
         parser.error("provide at least two distinct model seeds")
-    run_comparison(args.samples, args.epochs, tuple(args.seeds), args.data_seed)
+    records = run_comparison(args.samples, args.epochs, tuple(args.seeds), args.data_seed,
+                             financial_data=args.financial_data)
+    output = args.output or Path("output/comparison")
+    if args.output is None and args.financial_data is not None:
+        output = output / "sp500"
+    output.mkdir(parents=True, exist_ok=True)
+    write_csv(output / "runs.csv", records)
+    write_csv(output / "summary.csv", summarize(records))
 
 
 if __name__ == "__main__":

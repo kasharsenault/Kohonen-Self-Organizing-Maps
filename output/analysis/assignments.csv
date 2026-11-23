@@ -1,0 +1,504 @@
+company_id,name,sector,industry,row,col
+A,"Agilent Technologies, Inc.",Healthcare,Diagnostics & Research,6,7
+AAPL,Apple Inc.,Technology,Consumer Electronics,8,0
+ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,0,11
+ABNB,"Airbnb, Inc.",Consumer Cyclical,Travel Services,6,9
+ABT,Abbott Laboratories,Healthcare,Medical Devices,0,2
+ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,0,4
+ACN,Accenture plc,Technology,Information Technology Services,7,5
+ADBE,Adobe Inc.,Technology,Software - Application,4,8
+ADI,"Analog Devices, Inc.",Technology,Semiconductors,7,10
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,0,0
+ADP,"Automatic Data Processing, Inc.",Technology,Software - Application,8,1
+ADSK,"Autodesk, Inc.",Technology,Software - Application,5,9
+AEE,Ameren Corporation,Utilities,Utilities - Regulated Electric,2,2
+AEP,American Electric Power Company,Utilities,Utilities - Regulated Electric,3,2
+AES,The AES Corporation,Utilities,Utilities - Diversified,9,3
+AFL,AFLAC Incorporated,Financial Services,Insurance - Life,0,5
+AIG,"American International Group, I",Financial Services,Insurance - Diversified,3,3
+AIZ,"Assurant, Inc.",Financial Services,Insurance - Property & Casualty,0,2
+AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,4,2
+AKAM,"Akamai Technologies, Inc.",Technology,Software - Infrastructure,2,1
+ALB,Albemarle Corporation,Basic Materials,Specialty Chemicals,10,5
+ALGN,"Align Technology, Inc.",Healthcare,Medical Instruments & Supplies,10,5
+ALL,Allstate Corporation (The),Financial Services,Insurance - Property & Casualty,0,4
+ALLE,Allegion plc,Industrials,Security & Protection Services,7,3
+AMAT,"Applied Materials, Inc.",Technology,Semiconductor Equipment & Materials,5,11
+AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers,1,1
+AMD,"Advanced Micro Devices, Inc.",Technology,Semiconductors,9,11
+AME,"AMETEK, Inc.",Industrials,Specialty Industrial Machinery,7,7
+AMGN,Amgen Inc.,Healthcare,Drug Manufacturers - General,9,1
+AMP,"Ameriprise Financial, Inc.",Financial Services,Asset Management,5,8
+AMT,American Tower Corporation (REI,Real Estate,REIT - Specialty,10,1
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,5,7
+ANET,"Arista Networks, Inc.",Technology,Computer Hardware,5,11
+AON,Aon plc,Financial Services,Insurance Brokers,9,2
+AOS,A.O. Smith Corporation,Industrials,Specialty Industrial Machinery,8,5
+APA,APA Corporation,Energy,Oil & Gas E&P,4,4
+APD,"Air Products and Chemicals, Inc",Basic Materials,Specialty Chemicals,0,11
+APH,Amphenol Corporation,Technology,Electronic Components,6,11
+APO,"Apollo Global Management, Inc. ",Financial Services,Asset Management,11,6
+APP,Applovin Corporation,Communication Services,Advertising Agencies,3,11
+APTV,Aptiv PLC,Consumer Cyclical,Auto Parts,9,5
+ARE,Alexandria Real Estate Equities,Real Estate,REIT - Office,11,6
+ARES,Ares Management Corporation,Financial Services,Asset Management,10,8
+ATO,Atmos Energy Corporation,Utilities,Utilities - Regulated Gas,1,5
+AVGO,Broadcom Inc.,Technology,Semiconductors,5,11
+AVY,Avery Dennison Corporation,Consumer Cyclical,Packaging & Containers,8,3
+AWK,"American Water Works Company, I",Utilities,Utilities - Regulated Water,2,3
+AXON,"Axon Enterprise, Inc.",Industrials,Aerospace & Defense,10,11
+AXP,American Express Company,Financial Services,Credit Services,8,3
+AZO,"AutoZone, Inc.",Consumer Cyclical,Auto Parts,4,1
+BA,Boeing Company (The),Industrials,Aerospace & Defense,11,1
+BAC,Bank of America Corporation,Financial Services,Banks - Diversified,3,7
+BALL,Ball Corporation,Consumer Cyclical,Packaging & Containers,6,4
+BAX,Baxter International Inc.,Healthcare,Medical Instruments & Supplies,1,0
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,Specialty Retail,9,4
+BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,0,1
+BE,Bloom Energy Corporation,Industrials,Electrical Equipment & Parts,10,11
+BEN,"Franklin Templeton, Inc.",Financial Services,Asset Management,10,5
+BF-B,Brown Forman Inc,Consumer Defensive,Beverages - Wineries & Distilleries,1,4
+BG,Bunge Limited,Consumer Defensive,Farm Products,0,1
+BIIB,Biogen Inc.,Healthcare,Drug Manufacturers - General,11,8
+BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,Travel Services,3,7
+BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,6,5
+BLK,"BlackRock, Inc.",Financial Services,Asset Management,4,7
+BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General,2,2
+BNY,The Bank of New York Mellon Cor,Financial Services,Banks - Diversified,3,6
+BR,"Broadridge Financial Solutions,",Technology,Information Technology Services,8,3
+BRK-B,Berkshire Hathaway Inc. New,Financial Services,Insurance - Diversified,3,4
+BRO,"Brown & Brown, Inc.",Financial Services,Insurance Brokers,2,4
+BSX,Boston Scientific Corporation,Healthcare,Medical Devices,1,4
+BX,Blackstone Inc.,Financial Services,Asset Management,4,8
+BXP,"BXP, Inc.",Real Estate,REIT - Office,9,3
+C,"Citigroup, Inc.",Financial Services,Banks - Diversified,4,7
+CAH,"Cardinal Health, Inc.",Healthcare,Medical Distribution,4,1
+CARR,Carrier Global Corporation,Industrials,Building Products & Equipment,11,6
+CASY,"Caseys General Stores, Inc.",Consumer Cyclical,Specialty Retail,6,3
+CAT,"Caterpillar, Inc.",Industrials,Farm & Heavy Construction Machinery,4,9
+CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,0,4
+CBOE,"Cboe Global Markets, Inc.",Financial Services,Financial Data & Stock Exchanges,2,5
+CBRE,CBRE Group Inc,Real Estate,Real Estate Services,9,4
+CCI,Crown Castle Inc.,Real Estate,REIT - Specialty,8,7
+CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,11,3
+CDNS,"Cadence Design Systems, Inc.",Technology,Software - Application,7,9
+CDW,CDW Corporation,Technology,Information Technology Services,10,2
+CEG,Constellation Energy Corporatio,Utilities,Utilities - Independent Power Producers,5,4
+CF,"CF Industries Holdings, Inc.",Basic Materials,Agricultural Inputs,3,5
+CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,3,7
+CHD,"Church & Dwight Company, Inc.",Consumer Defensive,Household & Personal Products,1,3
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics,6,2
+CHTR,"Charter Communications, Inc.",Communication Services,Telecom Services,2,0
+CI,The Cigna Group,Healthcare,Healthcare Plans,0,1
+CIEN,Ciena Corporation,Technology,Communication Equipment,8,10
+CINF,Cincinnati Financial Corporatio,Financial Services,Insurance - Property & Casualty,0,5
+CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,11,0
+CLX,Clorox Company (The),Consumer Defensive,Household & Personal Products,6,0
+CMCSA,Comcast Corporation,Communication Services,Telecom Services,8,5
+CME,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges,0,8
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,Restaurants,8,2
+CMI,Cummins Inc.,Industrials,Specialty Industrial Machinery,10,4
+CMS,CMS Energy Corporation,Utilities,Utilities - Regulated Electric,2,1
+CNC,Centene Corporation,Healthcare,Healthcare Plans,10,6
+CNP,"CenterPoint Energy, Inc (Holdin",Utilities,Utilities - Regulated Electric,2,1
+COF,Capital One Financial Corporati,Financial Services,Credit Services,4,7
+COHR,Coherent Corp.,Technology,Scientific & Technical Instruments,7,11
+COIN,"Coinbase Global, Inc.",Financial Services,Financial Data & Stock Exchanges,9,11
+COO,"The Cooper Companies, Inc.",Healthcare,Medical Instruments & Supplies,7,6
+COP,ConocoPhillips,Energy,Oil & Gas E&P,4,4
+COR,"Cencora, Inc.",Healthcare,Medical Distribution,9,0
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,9,9
+CPAY,"Corpay, Inc.",Technology,Software - Infrastructure,9,2
+CPRT,"Copart, Inc.",Industrials,Specialty Business Services,3,7
+CPT,Camden Property Trust,Real Estate,REIT - Residential,0,9
+CRH,CRH PLC,Basic Materials,Building Materials,9,5
+CRL,Charles River Laboratories Inte,Healthcare,Diagnostics & Research,11,9
+CRM,"Salesforce, Inc.",Technology,Software - Application,4,7
+CRWD,"CrowdStrike Holdings, Inc.",Technology,Software - Infrastructure,11,11
+CSCO,"Cisco Systems, Inc.",Technology,Communication Equipment,5,5
+CSGP,"CoStar Group, Inc.",Real Estate,Real Estate Services,9,8
+CSX,CSX Corporation,Industrials,Railroads,4,7
+CTAS,Cintas Corporation,Industrials,Specialty Business Services,7,8
+CTSH,Cognizant Technology Solutions ,Technology,Information Technology Services,7,5
+CVNA,Carvana Co.,Consumer Cyclical,Auto & Truck Dealerships,6,11
+CVS,CVS Health Corporation,Healthcare,Healthcare Plans,1,1
+CVX,Chevron Corporation,Energy,Oil & Gas Integrated,4,3
+D,"Dominion Energy, Inc.",Utilities,Utilities - Regulated Electric,3,2
+DAL,"Delta Air Lines, Inc.",Industrials,Airlines,10,4
+DASH,"DoorDash, Inc.",Consumer Cyclical,Internet Retail,8,11
+DD,"DuPont de Nemours, Inc.",Basic Materials,Specialty Chemicals,10,7
+DDOG,"Datadog, Inc.",Technology,Software - Application,11,11
+DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,9,3
+DECK,Deckers Outdoor Corporation,Consumer Cyclical,Footwear & Accessories,5,7
+DELL,Dell Technologies Inc.,Technology,Computer Hardware,5,0
+DG,Dollar General Corporation,Consumer Defensive,Discount Stores,1,1
+DGX,Quest Diagnostics Incorporated,Healthcare,Diagnostics & Research,0,2
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,Residential Construction,9,5
+DHR,Danaher Corporation,Healthcare,Diagnostics & Research,7,7
+DIS,Walt Disney Company (The),Communication Services,Entertainment,10,5
+DLR,"Digital Realty Trust, Inc.",Real Estate,REIT - Specialty,8,9
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores,7,2
+DOC,"Healthpeak Properties, Inc.",Real Estate,REIT - Healthcare Facilities,6,5
+DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,6,6
+DOW,Dow Inc.,Basic Materials,Chemicals,0,0
+DPZ,Domino's Pizza Inc,Consumer Cyclical,Restaurants,8,6
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants,10,1
+DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,2,0
+DUK,Duke Energy Corporation (Holdin,Utilities,Utilities - Regulated Electric,2,2
+DVA,DaVita Inc.,Healthcare,Medical Care Facilities,11,0
+DVN,Devon Energy Corporation,Energy,Oil & Gas E&P,5,3
+DXCM,"DexCom, Inc.",Healthcare,Medical Devices,5,8
+EBAY,eBay Inc.,Consumer Cyclical,Internet Retail,5,8
+ECHO,EchoStar Corporation,Communication Services,Telecom Services,0,8
+ECL,Ecolab Inc.,Basic Materials,Specialty Chemicals,8,8
+ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,1,2
+EFX,"Equifax, Inc.",Industrials,Consulting Services,9,4
+EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,0,4
+EIX,Edison International,Utilities,Utilities - Regulated Electric,2,1
+EL,"Estee Lauder Companies, Inc. (T",Consumer Defensive,Household & Personal Products,10,8
+ELV,"Elevance Health, Inc.",Healthcare,Healthcare Plans,0,1
+EME,"EMCOR Group, Inc.",Industrials,Engineering & Construction,6,4
+EMR,Emerson Electric Company,Industrials,Specialty Industrial Machinery,6,6
+EOG,"EOG Resources, Inc.",Energy,Oil & Gas E&P,4,4
+EQIX,"Equinix, Inc.",Real Estate,REIT - Specialty,9,8
+EQT,EQT Corporation,Energy,Oil & Gas E&P,0,5
+ERIE,Erie Indemnity Company,Financial Services,Insurance Brokers,0,3
+ES,Eversource Energy (D/B/A),Utilities,Utilities - Regulated Electric,2,1
+ESS,"Essex Property Trust, Inc.",Real Estate,REIT - Residential,8,7
+ETN,"Eaton Corporation, PLC",Industrials,Specialty Industrial Machinery,6,4
+ETR,Entergy Corporation,Utilities,Utilities - Regulated Electric,3,2
+EVRG,"Evergy, Inc.",Utilities,Utilities - Regulated Electric,3,2
+EW,Edwards Lifesciences Corporatio,Healthcare,Medical Devices,8,8
+EXC,Exelon Corporation,Utilities,Utilities - Regulated Electric,2,1
+EXE,Expand Energy Corporation,Energy,Oil & Gas E&P,3,4
+EXPD,Expeditors International of Was,Industrials,Integrated Freight & Logistics,5,4
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,Travel Services,8,2
+EXR,Extra Space Storage Inc,Real Estate,REIT - Industrial,2,7
+F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,11,2
+FANG,"Diamondback Energy, Inc.",Energy,Oil & Gas E&P,4,3
+FAST,Fastenal Company,Industrials,Industrial Distribution,7,8
+FCX,"Freeport-McMoRan, Inc.",Basic Materials,Copper,10,5
+FDS,FactSet Research Systems Inc.,Financial Services,Financial Data & Stock Exchanges,1,5
+FDX,FedEx Corporation,Industrials,Integrated Freight & Logistics,10,4
+FDXF,"FedEx Freight Holding Company, ",Industrials,Integrated Freight & Logistics,5,0
+FE,FirstEnergy Corp.,Utilities,Utilities - Regulated Electric,2,0
+FERG,Ferguson Enterprises Inc.,Industrials,Industrial Distribution,9,4
+FFIV,"F5, Inc.",Technology,Software - Infrastructure,5,6
+FICO,Fair Isaac Corporation,Technology,Software - Application,2,9
+FIS,Fidelity National Information S,Technology,Information Technology Services,4,5
+FISV,"Fiserv, Inc.",,,7,6
+FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,5,4
+FIX,"Comfort Systems USA, Inc.",Industrials,Engineering & Construction,6,11
+FLEX,Flex Ltd.,Technology,Electronic Components,11,4
+FOX,Fox Corporation,Communication Services,Entertainment,3,3
+FOXA,Fox Corporation,Communication Services,Entertainment,3,3
+FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,2,7
+FSLR,"First Solar, Inc.",Technology,Solar,3,8
+FTNT,"Fortinet, Inc.",Technology,Software - Infrastructure,8,0
+FTV,Fortive Corporation,Technology,Scientific & Technical Instruments,7,6
+GD,General Dynamics Corporation,Industrials,Aerospace & Defense,0,2
+GDDY,GoDaddy Inc.,Technology,Software - Infrastructure,5,0
+GE,GE Aerospace,Industrials,Aerospace & Defense,5,9
+GEHC,GE HealthCare Technologies Inc.,Healthcare,Medical Devices,7,5
+GEN,Gen Digital Inc.,Technology,Software - Infrastructure,9,2
+GEV,GE Vernova Inc.,Industrials,Specialty Industrial Machinery,5,10
+GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General,1,0
+GIS,"General Mills, Inc.",Consumer Defensive,Packaged Foods,1,0
+GL,Globe Life Inc.,Financial Services,Insurance - Life,1,4
+GLW,Corning Incorporated,Technology,Electronic Components,6,7
+GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,11,3
+GNRC,Generac Holdlings Inc.,Industrials,Specialty Industrial Machinery,11,4
+GOOG,Alphabet Inc.,Communication Services,Internet Content & Information,2,9
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,2,9
+GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,11,9
+GPN,Global Payments Inc.,Industrials,Specialty Business Services,11,9
+GRMN,Garmin Ltd.,Technology,Scientific & Technical Instruments,3,6
+GS,"Goldman Sachs Group, Inc. (The)",Financial Services,Capital Markets,11,1
+GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,6,8
+HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,0,11
+HAS,"Hasbro, Inc.",Consumer Cyclical,Leisure,9,0
+HBAN,Huntington Bancshares Incorpora,Financial Services,Banks - Regional,4,5
+HCA,"HCA Healthcare, Inc.",Healthcare,Medical Care Facilities,9,6
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,Home Improvement Retail,9,0
+HIG,"The Hartford Insurance Group, I",Financial Services,Insurance - Diversified,0,4
+HII,"Huntington Ingalls Industries, ",Industrials,Aerospace & Defense,0,2
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Lodging,2,8
+HON,Honeywell International Inc.,Industrials,Conglomerates,8,4
+HONA,Honeywell Aerospace Inc.,Industrials,Aerospace & Defense,4,1
+HOOD,"Robinhood Markets, Inc.",Financial Services,Capital Markets,3,9
+HPE,Hewlett Packard Enterprise Comp,Technology,Communication Equipment,11,4
+HPQ,HP Inc.,Technology,Computer Hardware,5,0
+HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,0,1
+HSIC,"Henry Schein, Inc.",Healthcare,Medical Distribution,7,5
+HST,"Host Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel,8,6
+HSY,The Hershey Company,Consumer Defensive,Confectioners,1,3
+HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,6,4
+HUM,Humana Inc.,Healthcare,Healthcare Plans,6,3
+HWM,Howmet Aerospace Inc.,Industrials,Aerospace & Defense,6,10
+IBKR,"Interactive Brokers Group, Inc.",Financial Services,Capital Markets,10,3
+IBM,International Business Machines,Technology,Information Technology Services,8,3
+ICE,Intercontinental Exchange Inc.,Financial Services,Financial Data & Stock Exchanges,1,7
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,Diagnostics & Research,5,9
+IEX,IDEX Corporation,Industrials,Specialty Industrial Machinery,7,7
+IFF,International Flavors & Fragran,Basic Materials,Specialty Chemicals,11,9
+ILMN,"Illumina, Inc.",Healthcare,Diagnostics & Research,5,8
+INCY,Incyte Corporation,Healthcare,Biotechnology,10,7
+INTC,Intel Corporation,Technology,Semiconductors,11,5
+INTU,Intuit Inc.,Technology,Software - Application,4,6
+INVH,Invitation Homes Inc.,Real Estate,REIT - Residential,1,6
+IP,International Paper Company,Consumer Cyclical,Packaging & Containers,11,6
+IQV,"IQVIA Holdings, Inc.",Healthcare,Diagnostics & Research,9,3
+IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery,6,6
+IRM,Iron Mountain Incorporated (Del,Real Estate,REIT - Specialty,10,7
+ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,7,10
+IT,"Gartner, Inc.",Technology,Information Technology Services,6,0
+ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,9,0
+IVZ,Invesco Ltd,Financial Services,Asset Management,11,5
+J,Jacobs Solutions Inc.,Industrials,Engineering & Construction,6,3
+JBHT,"J.B. Hunt Transport Services, I",Industrials,Integrated Freight & Logistics,10,4
+JBL,Jabil Inc.,Technology,Electronic Components,10,2
+JCI,Johnson Controls International ,Industrials,Building Products & Equipment,6,7
+JKHY,"Jack Henry & Associates, Inc.",Technology,Information Technology Services,2,4
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,1,3
+JPM,JP Morgan Chase & Co.,Financial Services,Banks - Diversified,2,7
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,5,3
+KEY,KeyCorp,Financial Services,Banks - Regional,3,7
+KEYS,Keysight Technologies Inc.,Technology,Scientific & Technical Instruments,7,10
+KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,0,0
+KIM,Kimco Realty Corporation (HC),Real Estate,REIT - Retail,2,7
+KKR,KKR & Co. Inc.,Financial Services,Asset Management,9,5
+KLAC,KLA Corporation,Technology,Semiconductor Equipment & Materials,4,10
+KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,7,1
+KMI,"Kinder Morgan, Inc.",Energy,Oil & Gas Midstream,2,3
+KO,Coca-Cola Company (The),Consumer Defensive,Beverages - Non-Alcoholic,2,5
+KR,Kroger Company (The),Consumer Defensive,Grocery Stores,2,0
+L,Loews Corporation,Financial Services,Insurance - Property & Casualty,0,2
+LDOS,"Leidos Holdings, Inc.",Technology,Information Technology Services,1,1
+LEN,Lennar Corporation,Consumer Cyclical,Residential Construction,9,5
+LH,Labcorp Holdings Inc.,Healthcare,Diagnostics & Research,7,4
+LHX,"L3Harris Technologies, Inc.",Industrials,Aerospace & Defense,0,2
+LII,"Lennox International, Inc.",Industrials,Building Products & Equipment,8,2
+LIN,Linde plc,Basic Materials,Specialty Chemicals,7,7
+LITE,Lumentum Holdings Inc.,Technology,Communication Equipment,1,11
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,8,1
+LMT,Lockheed Martin Corporation,Industrials,Aerospace & Defense,7,1
+LNT,Alliant Energy Corporation,Utilities,Utilities - Regulated Electric,2,2
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,4,1
+LRCX,Lam Research Corporation,Technology,Semiconductor Equipment & Materials,4,11
+LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,8,5
+LUV,Southwest Airlines Company,Industrials,Airlines,10,4
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,Resorts & Casinos,6,0
+LYB,LyondellBasell Industries NV,Basic Materials,Specialty Chemicals,1,1
+LYV,"Live Nation Entertainment, Inc.",Communication Services,Entertainment,10,1
+MA,Mastercard Incorporated,Financial Services,Credit Services,8,0
+MAA,Mid-America Apartment Communiti,Real Estate,REIT - Residential,8,7
+MAR,Marriott International,Consumer Cyclical,Lodging,2,8
+MAS,Masco Corporation,Industrials,Building Products & Equipment,4,0
+MCD,McDonald's Corporation,Consumer Cyclical,Restaurants,5,0
+MCHP,Microchip Technology Incorporat,Technology,Semiconductors,0,11
+MCK,McKesson Corporation,Healthcare,Medical Distribution,4,1
+MCO,Moody's Corporation,Financial Services,Financial Data & Stock Exchanges,8,1
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,1,2
+MDT,Medtronic plc.,Healthcare,Medical Devices,3,3
+MET,"MetLife, Inc.",Financial Services,Insurance - Life,9,3
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,2,9
+MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,11,1
+MKC,"McCormick & Company, Incorporat",Consumer Defensive,Packaged Foods,4,5
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,Building Materials,2,8
+MMM,3M Company,Industrials,Conglomerates,9,1
+MNST,Monster Beverage Corporation,Consumer Defensive,Beverages - Non-Alcoholic,7,8
+MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,4,0
+MOS,Mosaic Company (The),Basic Materials,Agricultural Inputs,11,6
+MPC,Marathon Petroleum Corporation,Energy,Oil & Gas Refining & Marketing,5,3
+MPWR,"Monolithic Power Systems, Inc.",Technology,Semiconductors,8,11
+MRK,"Merck & Company, Inc.",Healthcare,Drug Manufacturers - General,11,8
+MRNA,"Moderna, Inc.",Healthcare,Biotechnology,11,6
+MRSH,Marsh,Financial Services,Insurance Brokers,2,2
+MRVL,"Marvell Technology, Inc.",Technology,Semiconductors,8,11
+MS,Morgan Stanley,Financial Services,Capital Markets,11,2
+MSCI,MSCI Inc.,Financial Services,Financial Data & Stock Exchanges,2,8
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,2,9
+MSI,"Motorola Solutions, Inc.",Technology,Communication Equipment,9,1
+MTB,M&T Bank Corporation,Financial Services,Banks - Regional,1,6
+MTD,"Mettler-Toledo International, I",Healthcare,Diagnostics & Research,11,1
+MU,"Micron Technology, Inc.",Technology,Semiconductors,2,11
+NCLH,Norwegian Cruise Line Holdings ,Consumer Cyclical,Travel Services,11,2
+NDAQ,"Nasdaq, Inc.",Financial Services,Financial Data & Stock Exchanges,1,7
+NDSN,Nordson Corporation,Industrials,Specialty Industrial Machinery,7,7
+NEE,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,0,7
+NEM,Newmont Corporation,Basic Materials,Gold,3,5
+NFLX,"Netflix, Inc.",Communication Services,Entertainment,3,9
+NI,NiSource Inc,Utilities,Utilities - Regulated Gas,2,2
+NKE,"Nike, Inc.",Consumer Cyclical,Footwear & Accessories,8,5
+NOC,Northrop Grumman Corporation,Industrials,Aerospace & Defense,0,3
+NOW,"ServiceNow, Inc.",Technology,Software - Application,9,9
+NRG,"NRG Energy, Inc.",Utilities,Utilities - Independent Power Producers,11,2
+NSC,Norfolk Southern Corporation,Industrials,Railroads,5,6
+NTAP,"NetApp, Inc.",Technology,Software - Infrastructure,4,10
+NTRS,Northern Trust Corporation,Financial Services,Asset Management,4,7
+NUE,Nucor Corporation,Basic Materials,Steel,11,4
+NVDA,NVIDIA Corporation,Technology,Semiconductors,3,11
+NVR,"NVR, Inc.",Consumer Cyclical,Residential Construction,8,5
+NWS,News Corporation,Communication Services,Entertainment,9,6
+NWSA,News Corporation,Communication Services,Entertainment,9,6
+NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,4,9
+O,Realty Income Corporation,Real Estate,REIT - Retail,2,4
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,Trucking,6,7
+OKE,"ONEOK, Inc.",Energy,Oil & Gas Midstream,5,4
+OKTA,"Okta, Inc.",Technology,Software - Infrastructure,10,10
+OMC,Omnicom Group Inc.,Communication Services,Advertising Agencies,5,3
+ON,ON Semiconductor Corporation,Technology,Semiconductors,11,4
+ORCL,Oracle Corporation,Technology,Software - Infrastructure,4,9
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,Auto Parts,4,1
+OTIS,Otis Worldwide Corporation,Industrials,Specialty Industrial Machinery,7,5
+OXY,Occidental Petroleum Corporatio,Energy,Oil & Gas E&P,3,4
+P,"Everpure, Inc.",Technology,Computer Hardware,10,10
+PANW,"Palo Alto Networks, Inc.",Technology,Software - Infrastructure,11,11
+PAYX,"Paychex, Inc.",Technology,Software - Application,2,6
+PCAR,PACCAR Inc.,Industrials,Farm & Heavy Construction Machinery,6,5
+PCG,Pacific Gas & Electric Co.,Utilities,Utilities - Regulated Electric,2,1
+PEG,Public Service Enterprise Group,Utilities,Utilities - Regulated Electric,2,1
+PEP,"Pepsico, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,7,2
+PFE,"Pfizer, Inc.",Healthcare,Drug Manufacturers - General,0,1
+PFG,Principal Financial Group Inc,Financial Services,Asset Management,6,4
+PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,1,3
+PGR,Progressive Corporation (The),Financial Services,Insurance - Property & Casualty,0,3
+PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,6,7
+PHM,"PulteGroup, Inc.",Consumer Cyclical,Residential Construction,9,5
+PKG,Packaging Corporation of Americ,Consumer Cyclical,Packaging & Containers,7,4
+PLD,"Prologis, Inc.",Real Estate,REIT - Industrial,2,8
+PLTR,Palantir Technologies Inc.,Technology,Software - Infrastructure,10,11
+PM,Philip Morris International Inc,Consumer Defensive,Tobacco,4,1
+PNC,"PNC Financial Services Group, I",Financial Services,Banks - Regional,3,6
+PNR,Pentair plc.,Industrials,Specialty Industrial Machinery,8,6
+PNW,Pinnacle West Capital Corporati,Utilities,Utilities - Regulated Electric,2,1
+PODD,Insulet Corporation,Healthcare,Medical Devices,6,5
+PPG,"PPG Industries, Inc.",Basic Materials,Specialty Chemicals,8,4
+PPL,PPL Corporation,Utilities,Utilities - Regulated Electric,3,2
+PRU,"Prudential Financial, Inc.",Financial Services,Insurance - Life,8,5
+PSA,Public Storage,Real Estate,REIT - Industrial,1,7
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,0,11
+PTC,PTC Inc.,Technology,Software - Application,0,6
+PWR,"Quanta Services, Inc.",Industrials,Engineering & Construction,7,11
+PYPL,"PayPal Holdings, Inc.",Financial Services,Credit Services,9,5
+Q,"Qnity Electronics, Inc.",Technology,Semiconductor Equipment & Materials,6,4
+QCOM,QUALCOMM Incorporated,Technology,Semiconductors,3,9
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services,4,9
+RDDT,"Reddit, Inc.",Communication Services,Internet Content & Information,5,11
+REG,Regency Centers Corporation,Real Estate,REIT - Retail,1,6
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,Biotechnology,4,4
+RF,Regions Financial Corporation,Financial Services,Banks - Regional,3,7
+RJF,"Raymond James Financial, Inc.",Financial Services,Asset Management,6,5
+RL,Ralph Lauren Corporation,Consumer Cyclical,Apparel Manufacturing,5,8
+RMD,ResMed Inc.,Healthcare,Medical Instruments & Supplies,2,6
+ROK,"Rockwell Automation, Inc.",Industrials,Specialty Industrial Machinery,5,8
+ROL,"Rollins, Inc.",Consumer Cyclical,Personal Services,7,8
+ROP,"Roper Technologies, Inc.",Technology,Software - Application,1,6
+ROST,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail,7,3
+RSG,"Republic Services, Inc.",Industrials,Waste Management,1,2
+RTX,RTX Corporation,Industrials,Aerospace & Defense,0,2
+RVTY,"Revvity, Inc.",Healthcare,Diagnostics & Research,10,7
+SBAC,SBA Communications Corporation,Real Estate,REIT - Specialty,2,7
+SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants,9,7
+SCHW,Charles Schwab Corporation (The,Financial Services,Capital Markets,0,7
+SHW,Sherwin-Williams Company (The),Basic Materials,Specialty Chemicals,9,1
+SJM,The J.M. Smucker Company,Consumer Defensive,Packaged Foods,0,1
+SKYD,Skydance Corporation,Communication Services,Entertainment,11,5
+SLB,SLB Limited,Energy,Oil & Gas Equipment & Services,7,5
+SMCI,"Super Micro Computer, Inc.",Technology,Computer Hardware,2,11
+SNA,Snap-On Incorporated,Industrials,Tools & Accessories,1,5
+SNDK,Sandisk Corporation,Technology,Computer Hardware,1,11
+SNPS,"Synopsys, Inc.",Technology,Software - Infrastructure,9,10
+SO,Southern Company (The),Utilities,Utilities - Regulated Electric,2,2
+SOLV,Solventum Corporation,Healthcare,Medical Instruments & Supplies,10,8
+SPG,"Simon Property Group, Inc.",Real Estate,REIT - Retail,10,0
+SPGI,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges,2,7
+SRE,DBA Sempra,Utilities,Utilities - Diversified,0,10
+STE,STERIS plc (Ireland),Healthcare,Medical Devices,7,6
+STLD,"Steel Dynamics, Inc.",Basic Materials,Steel,11,4
+STT,State Street Corporation,Financial Services,Asset Management,4,7
+STX,Seagate Technology Holdings PLC,Technology,Computer Hardware,3,11
+STZ,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Brewers,2,3
+SW,Smurfit WestRock plc,Consumer Cyclical,Packaging & Containers,11,7
+SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,9,6
+SWKS,"Skyworks Solutions, Inc.",Technology,Semiconductors,10,7
+SYF,Synchrony Financial,Financial Services,Credit Services,3,8
+SYK,Stryker Corporation,Healthcare,Medical Devices,8,7
+SYY,Sysco Corporation,Consumer Defensive,Food Distribution,10,2
+T,AT&T Inc.,Communication Services,Telecom Services,1,1
+TDG,Transdigm Group Incorporated,Industrials,Aerospace & Defense,5,5
+TDY,Teledyne Technologies Incorpora,Technology,Scientific & Technical Instruments,7,7
+TECH,Bio-Techne Corp,Healthcare,Biotechnology,9,9
+TEL,TE Connectivity plc,Technology,Electronic Components,5,6
+TER,"Teradyne, Inc.",Technology,Semiconductor Equipment & Materials,5,11
+TFC,Truist Financial Corporation,Financial Services,Banks - Regional,0,6
+TGT,Target Corporation,Consumer Defensive,Discount Stores,8,4
+TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,Apparel Retail,7,2
+TKO,"TKO Group Holdings, Inc.",Communication Services,Entertainment,6,3
+TMO,Thermo Fisher Scientific Inc,Healthcare,Diagnostics & Research,8,8
+TMUS,"T-Mobile US, Inc.",Communication Services,Telecom Services,2,1
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas E&P,0,8
+TPR,"Tapestry, Inc.",Consumer Cyclical,Luxury Goods,11,0
+TRGP,"Targa Resources, Inc.",Energy,Oil & Gas Midstream,10,1
+TRMB,Trimble Inc.,Technology,Scientific & Technical Instruments,11,6
+TROW,"T. Rowe Price Group, Inc.",Financial Services,Asset Management,3,8
+TRV,"The Travelers Companies, Inc.",Financial Services,Insurance - Property & Casualty,0,4
+TSCO,Tractor Supply Company,Consumer Cyclical,Specialty Retail,2,0
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,11,11
+TSN,"Tyson Foods, Inc.",Consumer Defensive,Farm Products,0,0
+TT,Trane Technologies plc,Industrials,Building Products & Equipment,6,8
+TTWO,"Take-Two Interactive Software, ",Communication Services,Electronic Gaming & Multimedia,9,9
+TWLO,Twilio Inc.,Technology,Software - Infrastructure,8,10
+TXN,Texas Instruments Incorporated,Technology,Semiconductors,5,10
+TXT,Textron Inc.,Industrials,Aerospace & Defense,7,5
+TYL,"Tyler Technologies, Inc.",Technology,Software - Application,9,9
+UAL,"United Airlines Holdings, Inc.",Industrials,Airlines,10,3
+UBER,"Uber Technologies, Inc.",Technology,Software - Application,10,6
+UDR,"UDR, Inc.",Real Estate,REIT - Residential,0,9
+UHS,"Universal Health Services, Inc.",Healthcare,Medical Care Facilities,8,4
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,Specialty Retail,7,3
+UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,0,1
+UNP,Union Pacific Corporation,Industrials,Railroads,2,6
+UPS,"United Parcel Service, Inc.",Industrials,Integrated Freight & Logistics,9,3
+URI,"United Rentals, Inc.",Industrials,Rental & Leasing Services,4,9
+USB,U.S. Bancorp,Financial Services,Banks - Regional,3,7
+V,Visa Inc.,Financial Services,Credit Services,0,8
+VEEV,Veeva Systems Inc.,Healthcare,Health Information Services,7,9
+VICI,VICI Properties Inc.,Real Estate,REIT - Diversified,0,8
+VLO,Valero Energy Corporation,Energy,Oil & Gas Refining & Marketing,5,3
+VLTO,Veralto Corp,Industrials,Pollution & Treatment Controls,7,8
+VMC,Vulcan Materials Company (Holdi,Basic Materials,Building Materials,8,6
+VMRK,Vivmark Residential,Real Estate,REIT - Residential,5,3
+VRSK,"Verisk Analytics, Inc.",Industrials,Consulting Services,4,1
+VRSN,"VeriSign, Inc.",Technology,Software - Infrastructure,1,8
+VRT,"Vertiv Holdings, LLC",Industrials,Electrical Equipment & Parts,6,11
+VRTX,Vertex Pharmaceuticals Incorpor,Healthcare,Biotechnology,2,5
+VST,Vistra Corp.,Utilities,Utilities - Independent Power Producers,10,2
+VTR,"Ventas, Inc.",Real Estate,REIT - Healthcare Facilities,11,9
+VTRS,Viatris Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,11,6
+VYLR,Vylor Inc.,Financial Services,Shell Companies,11,8
+VZ,Verizon Communications Inc.,Communication Services,Telecom Services,2,1
+WAB,Westinghouse Air Brake Technolo,Industrials,Railroads,8,7
+WAT,Waters Corporation,Healthcare,Diagnostics & Research,11,10
+WDAY,"Workday, Inc.",Technology,Software - Application,8,9
+WDC,Western Digital Corporation,Technology,Computer Hardware,3,11
+WEC,"WEC Energy Group, Inc.",Utilities,Utilities - Regulated Electric,2,2
+WELL,Welltower Inc.,Real Estate,REIT - Healthcare Facilities,9,10
+WFC,Wells Fargo & Company,Financial Services,Banks - Diversified,1,6
+WM,"Waste Management, Inc.",Industrials,Waste Management,2,0
+WMB,"Williams Companies, Inc. (The)",Energy,Oil & Gas Midstream,2,5
+WMT,Walmart Inc.,Consumer Defensive,Discount Stores,9,8
+WRB,W.R. Berkley Corporation,Financial Services,Insurance - Property & Casualty,0,3
+WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,Specialty Retail,5,8
+WST,"West Pharmaceutical Services, I",Healthcare,Medical Instruments & Supplies,7,9
+WTW,Willis Towers Watson Public Lim,Financial Services,Insurance Brokers,2,3
+WY,Weyerhaeuser Company,Real Estate,REIT - Specialty,9,7
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,Resorts & Casinos,4,0
+XEL,Xcel Energy Inc.,Utilities,Utilities - Regulated Electric,2,2
+XOM,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,4,3
+XYL,Xylem Inc.,Industrials,Specialty Industrial Machinery,8,6
+XYZ,"Block, Inc.",Technology,Software - Infrastructure,8,11
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,Restaurants,0,9
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,Medical Devices,0,2
+ZBRA,Zebra Technologies Corporation,Technology,Communication Equipment,11,4
+ZTS,Zoetis Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,9,2
